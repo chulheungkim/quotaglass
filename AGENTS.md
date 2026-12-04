@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 This file provides project guidance for AI coding agents working in this
 repository.
