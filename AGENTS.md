@@ -22,7 +22,21 @@ cargo test --manifest-path src-tauri/Cargo.toml
 
 ## Version Control
 
-GitButler is not configured for this repository. Use plain git.
+This repository is GitButler-managed: its intrinsic GitButler metadata selects
+the backend, so every mutation goes through `but` and raw git writes are
+blocked. Authorization and parallel-agent ownership follow the global
+`~/.claude/rules/vcs-workflow.md` policy.
+
+Changes reach `main` only through a pull request, never a direct push:
+
+1. Commit to a `<type>/<task>` GitButler branch with `but commit -b <branch>`.
+2. Open the PR with `but pr new <branch> -F <message-file>`; it pushes the
+   branch itself. PR titles follow the commit convention
+   `type(scope): <content>`.
+3. Squash-merge the PR on GitHub, then update the workspace with `but pull`.
+
+The full recipe lives in the installed `but` skill and
+`~/second-brain/builder/topics/gitbutler-pr-workflow.md`.
 
 ## Architecture
 
