@@ -46,7 +46,7 @@
 - `src-tauri/tauri.conf.json` — product, title, and bundle identity.
 - `index.html` — document title.
 - `scripts/deploy.sh` — QuotaGlass install plus legacy app replacement.
-- `README.md` and `CLAUDE.md` — current identity, architecture, commands, and provider behavior.
+- `README.md` and `AGENTS.md` — current identity, architecture, commands, and provider behavior.
 
 ---
 
@@ -1125,7 +1125,7 @@ git commit -m "feat(ui): add codex and global view switching"
 - Modify: `index.html`
 - Modify: `scripts/deploy.sh`
 - Modify: `README.md`
-- Modify: `CLAUDE.md`
+- Modify: `AGENTS.md`
 
 **Interfaces:**
 
@@ -1233,7 +1233,7 @@ Run:
 
 ```bash
 rg -n "claude-usage-widget|Claude Usage|com\\.chulheong\\.claudeusage|claude_usage_widget_lib" \
-  package.json src-tauri src index.html scripts README.md CLAUDE.md
+  package.json src-tauri src index.html scripts README.md AGENTS.md
 ```
 
 Expected: matches only in explicit legacy migration/removal constants and
@@ -1256,7 +1256,7 @@ Expected: all pass.
 - [ ] **Step 7: Commit the rename and documentation**
 
 ```bash
-git add -- package.json pnpm-lock.yaml src-tauri/Cargo.toml src-tauri/Cargo.lock src-tauri/src/main.rs src-tauri/tauri.conf.json index.html scripts/deploy.sh README.md CLAUDE.md
+git add -- package.json pnpm-lock.yaml src-tauri/Cargo.toml src-tauri/Cargo.lock src-tauri/src/main.rs src-tauri/tauri.conf.json index.html scripts/deploy.sh README.md AGENTS.md
 git commit -m "feat(ui): rename app to quotaglass"
 ```
 
